@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Rami Mushtaq 👋
 
-<!--
-**rmccodeonline/rmccodeonline** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Developer: web applications, servers and internal systems**
 
-Here are some ideas to get you started:
+I build web platforms and business systems, and I work on server setup, maintenance and networking.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+- 🌐 Web application development
+- 🖥️ Server and infrastructure management
+- 🔧 Internal systems and network maintenance
+
+## Tech
+`HTML` `CSS` `JavaScript` `PHP`
+
+## Projects
+| Project | Description |
+|---|---|
+| **Al-Hader** | Attendance and absence management system |
+| **Ru'yati** | Goal and strategy tracking with analytical reports |
+| **E-Store** | E-commerce platform with product management and admin dashboard |
+| **Brand Souq** | Platform for showcasing brands and products |
+
+## Contact
+- 🌍 [rmccode.online](https://rmccode.online)
+- 📧 r.m.c.2ooc@gmail.com
+
+---
+<p dir="rtl">مبرمج ومطور أنظمة وتطبيقات ويب وسيرفرات. متاح للعمل عن بُعد والمشاريع البرمجية.</p>
