@@ -10,15 +10,10 @@ I build web platforms and business systems, and I work on server setup, maintena
 - 🔧 Internal systems and network maintenance
 
 ## Tech
-`HTML` `CSS` `JavaScript` `PHP`
+`JavaScript` `Node.js` `Cloudflare Workers` `Flutter` `Dart` `HTML` `CSS`
 
-## Projects
-| Project | Description |
-|---|---|
-| **Al-Hader** | Attendance and absence management system |
-| **Ru'yati** | Goal and strategy tracking with analytical reports |
-| **E-Store** | E-commerce platform with product management and admin dashboard |
-| **Brand Souq** | Platform for showcasing brands and products |
+## Featured project
+**[Brand Souq](https://github.com/rmccodeonline/brandsouq)**: a multi-store e-commerce platform with a serverless backend, web dashboards, and Flutter apps for merchants and employees.
 
 ## Contact
 - 🌍 [rmccode.online](https://rmccode.online)
