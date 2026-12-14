@@ -15,6 +15,10 @@ I build web platforms and business systems, and I work on server setup, maintena
 ## Featured project
 **[Brand Souq](https://github.com/rmccodeonline/brandsouq)**: a multi-store e-commerce platform with a serverless backend, web dashboards, and Flutter apps for merchants and employees.
 
+🌐 Live: [brandsouq.online](https://brandsouq.online/)
+
+_The repository holds showcase files only, not the full source code._
+
 ## Contact
 - 🌍 [rmccode.online](https://rmccode.online)
 - 📧 r.m.c.2ooc@gmail.com
