@@ -16,7 +16,8 @@ I build web platforms and business systems, and I work on server setup, maintena
 | Project | Description |
 |---|---|
 | **[ERP Plus](https://github.com/rmccodeonline/erpplus)** | Flutter ERP app (accounting, inventory, invoices, POS) with a Node.js API: JWT, refresh-token rotation, rate limiting |
-| **[Brand Souq](https://github.com/rmccodeonline/brandsouq)** | Multi-store e-commerce platform ([live](https://brandsouq.online/)). The repository holds showcase files only, not the full source |
+| **[Marketplace web dashboards](https://github.com/rmccodeonline/brandsouq)** | Multi-store e-commerce platform: admin, merchant and employee dashboards (showcase files only) |
+| **[Marketplace mobile apps](https://github.com/rmccodeonline/brandsouq-apps)** | Three Flutter apps (shared UI package, merchant app, employee app) |
 | **[RMC CODE site](https://github.com/rmccodeonline/rmccode-site)** | My personal portfolio website |
 
 ## Contact
