@@ -12,12 +12,12 @@ I build web platforms and business systems, and I work on server setup, maintena
 ## Tech
 `JavaScript` `Node.js` `Express` `Cloudflare Workers` `Flutter` `Dart` `HTML` `CSS`
 
-## Featured project
-**[Brand Souq](https://github.com/rmccodeonline/brandsouq)**: a multi-store e-commerce platform with a serverless backend, web dashboards, and Flutter apps for merchants and employees.
-
-🌐 Live: [brandsouq.online](https://brandsouq.online/)
-
-_The repository holds showcase files only, not the full source code._
+## Projects
+| Project | Description |
+|---|---|
+| **[ERP Plus](https://github.com/rmccodeonline/erpplus)** | Flutter ERP app (accounting, inventory, invoices, POS) with a Node.js API: JWT, refresh-token rotation, rate limiting |
+| **[Brand Souq](https://github.com/rmccodeonline/brandsouq)** | Multi-store e-commerce platform ([live](https://brandsouq.online/)). The repository holds showcase files only, not the full source |
+| **[RMC CODE site](https://github.com/rmccodeonline/rmccode-site)** | My personal portfolio website |
 
 ## Contact
 - 🌍 [rmccode.online](https://rmccode.online)
