@@ -10,7 +10,7 @@ I build web platforms and business systems, and I work on server setup, maintena
 - 🔧 Internal systems and network maintenance
 
 ## Tech
-`JavaScript` `Node.js` `Cloudflare Workers` `Flutter` `Dart` `HTML` `CSS`
+`JavaScript` `Node.js` `Express` `Cloudflare Workers` `Flutter` `Dart` `HTML` `CSS`
 
 ## Featured project
 **[Brand Souq](https://github.com/rmccodeonline/brandsouq)**: a multi-store e-commerce platform with a serverless backend, web dashboards, and Flutter apps for merchants and employees.
